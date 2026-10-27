@@ -73,21 +73,21 @@ Things I like:
     </a>  
 </p>
 
-**Descriptions**:
+**Descriptions**:  
 <details>
-    <summary>Image Multitool</summary>
+    <summary><strong>Image Multitool</strong></summary>
     A Python program built with tkinter, and brought about with the dark arts. It's weird, it's clunky, it'll eat up all your ram sometimes, but it's mine.(Disclaimer: It shouldn't eat up your ram. If it does please let me know so we can fix it.) Some of the things this program can do: Count Files by extention, Search and copy files, reformat and optimize images, rename files with an excel spreadsheet, compare two folders, backup files to a different location. There is two entry points into the program. The CLI starts in multitool.py and the GUI starts in gui.py. 
 </details>
 <details>
-    <summary>simple-snake-game</summary>
+    <summary><strong>simple-snake-game</strong></summary>
     Simple snake game in Java. Uses java's native swing library. 
 </details>
 <details>
-    <summary>C-Plus-Plus-Code</summary> 
+    <summary><strong>C-Plus-Plus-Code</strong></summary> 
     A collection of programs that are informative or fun. Includes a dino jump game made in the terminal. Make your own burger. Check what your keys mean with the key translator. Play Asteroids in the terminal, or use check out what a sentance looks like to a computer with the Sentance to Binary Tool.
 </details>
 <details>
-    <summary>price-checker</summary>
+    <summary><strong>price-checker</strong></summary>
     A program that uses SerpApi, Apify, and Unwrangle to get product prices from certian retailers. Made with Flask, everything is stored locally and uses sqlite3 for information storage. 
 </details>
 
