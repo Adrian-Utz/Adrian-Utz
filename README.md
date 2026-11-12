@@ -88,7 +88,7 @@ Things I like:
 </details>
 <details>
     <summary><strong>price-checker</strong></summary>
-    A program that uses SerpApi, Apify, and Unwrangle to get product prices from certian retailers. Made with Flask, everything is stored locally and uses sqlite3 for information storage. 
+    A program that uses SerpApi, Apify, and Unwrangle to get product prices from certian retailers. Made with Flask, now updated with the ability to toggle between three modes: Local, LAN, and Public. Local and LAN have been tested. Public not so much, its more of an idea for now. 
 </details>
 
 ## Coding Interests
